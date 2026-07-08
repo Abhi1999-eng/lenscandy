@@ -15,7 +15,11 @@
 
 # next.js
 /.next/
+**/.next/
 /out/
+
+# mirrored/generated template cache paths
+C:\\Users\\*/
 
 # production
 /build

@@ -1,6 +1,12 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
+import LegacyScripts from "../components/LegacyScripts";
+
+import "./assets/css/bootstrap.min.css";
+import "./assets/css/main.css";
+import "./assets/css/fontawesome-all.min.css";
+import "./assets/css/swiper-bundle.min.css";
+import "./assets/css/magnific-popup.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -27,7 +33,10 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">{children}
+      <LegacyScripts />
+      </body>
+      
     </html>
   );
 }

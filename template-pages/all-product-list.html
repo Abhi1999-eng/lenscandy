@@ -1,0 +1,1034 @@
+<section class="breadcrumb m-0 bg--img fit-bg--img py-100" data-bg-img="/assets/images/common/breadcrumb-bg.png">
+
+
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="breadcrumb--wrapper d-flex flex-column justify-content-center align-items-center gap--16">
+                    <h1 class="breadcrumb--title">Product By List</h1>
+                    <ul class="breadcrumb--list d-flex justify-content-center align-items-center gap--16">
+                        <li class="breadcrumb--item"><a class='breadcrumb--link' href='/'>Home</a></li>
+                        <li class="breadcrumb--icon"><i class="fa-solid fa-circle"></i></li>
+                        <li class="breadcrumb--item"><span class="breadcrumb--item--text text--secondary"> Product By List </span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<section class="all-product-grid py-100">
+
+    <div class="container-fluid">
+        <div class="row gy-4">
+            <div class="col-lg-3">
+                <div class="filter-box--wrap">
+                    <div class="filter--box h--100 base--radius d-block">
+                        <form class="d-flex flex-column gap--32">
+                            <div class="base--card filter--group border-0">
+                                <div class="title--wrap">
+                                    <h6 class="title mb-0 fs--18 fw--500">Search</h6>
+                                </div>
+
+                                <div class="input--group search--input d-flex flex-nowrap position-relative">
+                                    <input type="text" name="search" class="form--control" value=""
+                                        placeholder="Search Product" id="productsearch">
+                                    <button class="search-btn">
+                                        <i class="fa-solid fa-magnifying-glass"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="base--card filter--group border-0">
+                                <div class="title--wrap">
+                                    <h6 class="title mb-0 fs--18 fw--500">Price</h6>
+                                </div>
+
+                                <div class="filter-item--wrap">
+                                    <div class="filter-item--content">
+                                        <div class="range-slider-box pt-4">
+                                            <div class="slider-box mb-4 pb-2">
+                                                <div class="sliderr">
+                                                    <div class="progresss"></div>
+                                                </div>
+                                                <div class="range-input">
+                                                    <input type="range" class="range-min" min="10" max="10000"
+                                                        value="10" step="100">
+                                                    <input type="range" class="range-max" min="0" max="10000"
+                                                        value="10000" step="100">
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="price-input d-flex justify-content-between align-items-center gap--24">
+                                                <h6 class=" mb-0 text--black7">$<span
+                                                        class="input-min min_price">10</span>
+                                                </h6>
+                                                <h6 class=" mb-0 text--black7">$<span
+                                                        class="input-max min_price">10000</span>
+                                                </h6>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="base--card filter--group border-0">
+                                <div class="title--wrap">
+                                    <h6 class="title mb-0 fs--18 fw--500">Colors:</h6>
+                                </div>
+
+                                <div class="filter-item--wrap">
+                                    <div class="filter-item--content">
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--radio mb-2">
+                                                <input class="form-check-input" type="radio" name="flexRadioDefault"
+                                                    id="Black">
+                                                <label class="form-radio-label" for="Black">
+                                                    Black
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(02)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--radio mb-2">
+                                                <input class="form-check-input" type="radio" name="flexRadioDefault"
+                                                    id="Red">
+                                                <label class="form-radio-label" for="Red">
+                                                    Red
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(12)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--radio mb-2">
+                                                <input class="form-check-input" type="radio" name="flexRadioDefault"
+                                                    id="Green">
+                                                <label class="form-radio-label" for="Green">
+                                                    Green
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(02)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--radio mb-2">
+                                                <input class="form-check-input" type="radio" name="flexRadioDefault"
+                                                    id="Yellow">
+                                                <label class="form-radio-label" for="Yellow">
+                                                    Yellow
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(06)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--radio mb-2">
+                                                <input class="form-check-input" type="radio" name="flexRadioDefault"
+                                                    id="Pink">
+                                                <label class="form-radio-label" for="Pink">
+                                                    Pink
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(06)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--radio mb-2">
+                                                <input class="form-check-input" type="radio" name="flexRadioDefault"
+                                                    id="Purple">
+                                                <label class="form-radio-label" for="Purple">
+                                                    Purple
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(16)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--radio mb-2">
+                                                <input class="form-check-input" type="radio" name="flexRadioDefault"
+                                                    id="Brown">
+                                                <label class="form-radio-label" for="Brown">
+                                                    Brown
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(20)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="base--card filter--group border-0">
+                                <div class="title--wrap">
+                                    <h6 class="title mb-0 fs--18 fw--500">Sizes:</h6>
+                                </div>
+
+                                <div class="filter-item--wrap">
+                                    <div class="filter-item--content">
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--check mb-2">
+                                                <input class="form-check-input" type="checkbox" name="flexRadioDefault"
+                                                    id="Small">
+                                                <label class="form-check-label" for="Small">
+                                                    Small
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(02)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--check mb-2">
+                                                <input class="form-check-input" type="checkbox" name="flexRadioDefault"
+                                                    id="Medium">
+                                                <label class="form-check-label" for="Medium">
+                                                    Medium
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(12)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--check mb-2">
+                                                <input class="form-check-input" type="checkbox" name="flexRadioDefault"
+                                                    id="Large">
+                                                <label class="form-check-label" for="Large">
+                                                    Large
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(02)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--check mb-2">
+                                                <input class="form-check-input" type="checkbox" name="flexRadioDefault"
+                                                    id="ExtraLarge">
+                                                <label class="form-check-label" for="ExtraLarge">
+                                                    Extra Large
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(06)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="base--card filter--group border-0">
+                                <div class="title--wrap">
+                                    <h6 class="title mb-0 fs--18 fw--500">Material:</h6>
+                                </div>
+                                <div class="filter-item--wrap">
+                                    <div class="filter-item--content">
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--check mb-2">
+                                                <input class="form-check-input" type="checkbox" name="flexRadioDefault"
+                                                    id="Cotton">
+                                                <label class="form-check-label" for="Cotton">
+                                                    Cotton
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(02)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--check mb-2">
+                                                <input class="form-check-input" type="checkbox" name="flexRadioDefault"
+                                                    id="Liquid">
+                                                <label class="form-check-label" for="Liquid">
+                                                    Liquid
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(19)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--check mb-2">
+                                                <input class="form-check-input" type="checkbox" name="flexRadioDefault"
+                                                    id="Concentrate">
+                                                <label class="form-check-label" for="Concentrate">
+                                                    Concentrate
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(12)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--check mb-2">
+                                                <input class="form-check-input" type="checkbox" name="flexRadioDefault"
+                                                    id="MetalFrame">
+                                                <label class="form-check-label" for="MetalFrame">
+                                                    Metal Frame
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(02)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--check mb-2">
+                                                <input class="form-check-input" type="checkbox" name="flexRadioDefault"
+                                                    id="PlasticMolded">
+                                                <label class="form-check-label" for="PlasticMolded">
+                                                    Plastic Molded
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(15)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--check mb-2">
+                                                <input class="form-check-input" type="checkbox" name="flexRadioDefault"
+                                                    id="Wood">
+                                                <label class="form-check-label" for="Wood">
+                                                    Wood
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(21)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--check mb-2">
+                                                <input class="form-check-input" type="checkbox" name="flexRadioDefault"
+                                                    id="Powder">
+                                                <label class="form-check-label" for="Powder">
+                                                    Powder
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(32)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="base--card filter--group border-0">
+                                <div class="title--wrap">
+                                    <h6 class="title mb-0 fs--18 fw--500">Brand:</h6>
+                                </div>
+
+                                <div class="filter-item--wrap">
+                                    <div class="filter-item--content">
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--check mb-2">
+                                                <input class="form-check-input" type="checkbox" name="flexRadioDefault"
+                                                    id="HomeCraft">
+                                                <label class="form-check-label" for="HomeCraft">
+                                                    HomeCraft
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(21)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--check mb-2">
+                                                <input class="form-check-input" type="checkbox" name="flexRadioDefault"
+                                                    id="UrbanNest">
+                                                <label class="form-check-label" for="UrbanNest">
+                                                    UrbanNest
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(12)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--check mb-2">
+                                                <input class="form-check-input" type="checkbox" name="flexRadioDefault"
+                                                    id="CleanEase">
+                                                <label class="form-check-label" for="CleanEase">
+                                                    CleanEase
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(36)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--check mb-2">
+                                                <input class="form-check-input" type="checkbox" name="flexRadioDefault"
+                                                    id="Comforta">
+                                                <label class="form-check-label" for="Comforta">
+                                                    Comforta
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(16)</p>
+                                        </div>
+                                        <div class="item d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="form--check mb-2">
+                                                <input class="form-check-input" type="checkbox" name="flexRadioDefault"
+                                                    id="SmartHome">
+                                                <label class="form-check-label" for="SmartHome">
+                                                    SmartHome
+                                                </label>
+                                            </div>
+                                            <p class="text-color--lt">(18)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-9">
+
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="product--topbar mb-30 w--100">
+                            <div class="row g-lg-0 gy-3 justify-content-between align-items-center">
+                                <div class="col-lg-6">
+                                    <p class="text-color--lt">Showing 1–16 of 17 results</p>
+                                </div>
+
+                                <div class="col-lg-3">
+                                    <div class="d-flex justify-content-end align-items-center gap--12 flex-shrink-0">
+
+                                        <select class="form--control form-select">
+                                            <option value="" selected>Default Sorting</option>
+                                            <option value="">Latest Product</option>
+                                            <option value="">Old Product</option>
+                                        </select>
+
+                                        <a class='cta bg--white radius--4 d-flex justify-content-center align-items-center flex-shrink-0' href='/all-product'>
+                                            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M11.2857 12.1429C11.2857 12.6162 11.6695 13 12.1429 13C12.6162 13 13 12.6162 13 12.1429C13 11.6695 12.6162 11.2857 12.1429 11.2857C11.6695 11.2857 11.2857 11.6695 11.2857 12.1429Z"
+                                                    stroke="black" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                                <path
+                                                    d="M6.14286 12.1429C6.14286 12.6162 6.52661 13 7 13C7.47339 13 7.85714 12.6162 7.85714 12.1429C7.85714 11.6695 7.47339 11.2857 7 11.2857C6.52661 11.2857 6.14286 11.6695 6.14286 12.1429Z"
+                                                    stroke="black" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                                <path
+                                                    d="M1 12.1429C1 12.6162 1.38376 13 1.85714 13C2.33053 13 2.71429 12.6162 2.71429 12.1429C2.71429 11.6695 2.33053 11.2857 1.85714 11.2857C1.38376 11.2857 1 11.6695 1 12.1429Z"
+                                                    stroke="black" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                                <path
+                                                    d="M11.2857 7C11.2857 7.47339 11.6695 7.85714 12.1429 7.85714C12.6162 7.85714 13 7.47339 13 7C13 6.52661 12.6162 6.14286 12.1429 6.14286C11.6695 6.14286 11.2857 6.52661 11.2857 7Z"
+                                                    stroke="black" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                                <path
+                                                    d="M6.14286 7C6.14286 7.47339 6.52661 7.85714 7 7.85714C7.47339 7.85714 7.85714 7.47339 7.85714 7C7.85714 6.52661 7.47339 6.14286 7 6.14286C6.52661 6.14286 6.14286 6.52661 6.14286 7Z"
+                                                    stroke="black" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                                <path
+                                                    d="M1 7C1 7.47339 1.38376 7.85714 1.85714 7.85714C2.33053 7.85714 2.71429 7.47339 2.71429 7C2.71429 6.52661 2.33053 6.14286 1.85714 6.14286C1.38376 6.14286 1 6.52661 1 7Z"
+                                                    stroke="black" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                                <path
+                                                    d="M11.2857 1.85714C11.2857 2.33053 11.6695 2.71429 12.1429 2.71429C12.6162 2.71429 13 2.33053 13 1.85714C13 1.38376 12.6162 1 12.1429 1C11.6695 1 11.2857 1.38376 11.2857 1.85714Z"
+                                                    stroke="black" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                                <path
+                                                    d="M6.14286 1.85714C6.14286 2.33053 6.52661 2.71429 7 2.71429C7.47339 2.71429 7.85714 2.33053 7.85714 1.85714C7.85714 1.38376 7.47339 1 7 1C6.52661 1 6.14286 1.38376 6.14286 1.85714Z"
+                                                    stroke="black" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                                <path
+                                                    d="M1 1.85714C1 2.33053 1.38376 2.71429 1.85714 2.71429C2.33053 2.71429 2.71429 2.33053 2.71429 1.85714C2.71429 1.38376 2.33053 1 1.85714 1C1.38376 1 1 1.38376 1 1.85714Z"
+                                                    stroke="black" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                            </svg>
+                                        </a>
+                                        <a class='cta bg--white radius--4 d-flex justify-content-center align-items-center flex-shrink-0' href='/all-product-list'>
+                                            <svg width="18" height="13" viewBox="0 0 18 13" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M1 12H17M1 6.5H17M1 1H17" stroke="black" stroke-width="2"
+                                                    stroke-linecap="round" stroke-linejoin="round" />
+                                            </svg>
+                                        </a>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row gy-4 mb-60">
+                    <div class="col-lg-12">
+                        <div class="product--card style--three list">
+                            <div class="row gy-4 align-items-center">
+                                <div class="col-lg-4 col-md-5">
+                                    <div
+                                        class="thumb--wrap mb-0 d-flex justify-content-center align-items-center position-relative w--100 radius--10 overflow-hidden">
+                                        <div
+                                            class="product-status d-flex justify-content-between align-items-center position-absolute w--100">
+                                            <div class="badge--wrap">
+                                                <span class="badge new fs--14 text--black fw--500">New</span>
+                                            </div>
+                                            <div class="fav-btn--wrap">
+                                                <button class="fav--btn p-0"><i
+                                                        class="fa-regular fa-heart"></i></button>
+                                            </div>
+                                        </div>
+
+                                        <div class="thumb">
+                                            <img src="/assets/images/product/l3-1.png" alt="...">
+                                        </div>
+
+                                        <div
+                                            class="cta--wrap d-flex justify-content-between align-items-center position-absolute w--100 gap--12">
+                                            <a class='product--cta text--black solid text-center fs--16 fw--500 d-flex align-items-center gap--8' href='/product-details'>
+                                                <svg width="19" height="13" viewBox="0 0 19 13" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M18.6961 5.99688C18.6687 5.93516 18.007 4.46719 16.5359 2.99609C14.5758 1.03594 12.1 0 9.37499 0C6.64999 0 4.17421 1.03594 2.21405 2.99609C0.742961 4.46719 0.0781175 5.9375 0.0538988 5.99688C0.0183622 6.07681 0 6.16331 0 6.25078C0 6.33826 0.0183622 6.42476 0.0538988 6.50469C0.0812425 6.56641 0.742961 8.03359 2.21405 9.50469C4.17421 11.4641 6.64999 12.5 9.37499 12.5C12.1 12.5 14.5758 11.4641 16.5359 9.50469C18.007 8.03359 18.6687 6.56641 18.6961 6.50469C18.7316 6.42476 18.75 6.33826 18.75 6.25078C18.75 6.16331 18.7316 6.07681 18.6961 5.99688ZM9.37499 11.25C6.9703 11.25 4.86952 10.3758 3.13046 8.65234C2.4169 7.94273 1.80983 7.13356 1.32812 6.25C1.8097 5.36636 2.41679 4.55717 3.13046 3.84766C4.86952 2.12422 6.9703 1.25 9.37499 1.25C11.7797 1.25 13.8805 2.12422 15.6195 3.84766C16.3345 4.557 16.9429 5.36619 17.4258 6.25C16.8625 7.30156 14.4086 11.25 9.37499 11.25ZM9.37499 2.5C8.63331 2.5 7.90829 2.71993 7.2916 3.13199C6.67492 3.54404 6.19427 4.12971 5.91044 4.81494C5.62662 5.50016 5.55235 6.25416 5.69705 6.98159C5.84174 7.70902 6.19889 8.3772 6.72334 8.90165C7.24779 9.4261 7.91597 9.78325 8.6434 9.92795C9.37083 10.0726 10.1248 9.99838 10.8101 9.71455C11.4953 9.43072 12.0809 8.95007 12.493 8.33339C12.9051 7.7167 13.125 6.99168 13.125 6.25C13.124 5.25576 12.7285 4.30253 12.0255 3.59949C11.3225 2.89645 10.3692 2.50103 9.37499 2.5ZM9.37499 8.75C8.88054 8.75 8.39719 8.60338 7.98607 8.32867C7.57494 8.05397 7.25451 7.66352 7.06529 7.20671C6.87607 6.74989 6.82657 6.24723 6.92303 5.76227C7.01949 5.27732 7.25759 4.83186 7.60722 4.48223C7.95686 4.1326 8.40231 3.8945 8.88727 3.79804C9.37222 3.70157 9.87488 3.75108 10.3317 3.9403C10.7885 4.12952 11.179 4.44995 11.4537 4.86107C11.7284 5.2722 11.875 5.75555 11.875 6.25C11.875 6.91304 11.6116 7.54893 11.1428 8.01777C10.6739 8.48661 10.038 8.75 9.37499 8.75Z"
+                                                        fill="black" />
+                                                </svg>
+                                                QUICK VIEW
+                                            </a>
+                                            <button
+                                                class="product--cta text--black fs--16 fw--500 d-flex align-items-center gap--8">
+                                                <svg width="18" height="16" viewBox="0 0 18 16" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M17.4944 14.2281L16.3803 4.85313C16.3442 4.54767 16.1967 4.26626 15.9661 4.06274C15.7354 3.85922 15.4379 3.74787 15.1303 3.75H12.503C12.503 2.75544 12.1079 1.80161 11.4046 1.09835C10.7013 0.395088 9.74752 0 8.75295 0C7.75839 0 6.80456 0.395088 6.1013 1.09835C5.39804 1.80161 5.00295 2.75544 5.00295 3.75H2.37249C2.06491 3.74787 1.76735 3.85922 1.53673 4.06274C1.3061 4.26626 1.15862 4.54767 1.12249 4.85313L0.00842284 14.2281C-0.011993 14.4031 0.00480623 14.5804 0.057719 14.7484C0.110632 14.9165 0.198463 15.0714 0.315454 15.2031C0.433291 15.3354 0.577689 15.4413 0.739227 15.514C0.900765 15.5867 1.07581 15.6245 1.25295 15.625H16.2467C16.4249 15.6254 16.6012 15.588 16.7638 15.5153C16.9265 15.4426 17.0719 15.3362 17.1905 15.2031C17.3069 15.0712 17.3942 14.9161 17.4465 14.7481C17.4989 14.5801 17.5152 14.4029 17.4944 14.2281ZM8.75295 1.25C9.416 1.25 10.0519 1.51339 10.5207 1.98223C10.9896 2.45107 11.253 3.08696 11.253 3.75H6.25295C6.25295 3.08696 6.51635 2.45107 6.98519 1.98223C7.45403 1.51339 8.08991 1.25 8.75295 1.25ZM1.25295 14.375L2.37249 5H5.00295V6.875C5.00295 7.04076 5.0688 7.19973 5.18601 7.31694C5.30322 7.43415 5.46219 7.5 5.62795 7.5C5.79371 7.5 5.95269 7.43415 6.0699 7.31694C6.18711 7.19973 6.25295 7.04076 6.25295 6.875V5H11.253V6.875C11.253 7.04076 11.3188 7.19973 11.436 7.31694C11.5532 7.43415 11.7122 7.5 11.878 7.5C12.0437 7.5 12.2027 7.43415 12.3199 7.31694C12.4371 7.19973 12.503 7.04076 12.503 6.875V5H15.1397L16.2467 14.375H1.25295Z"
+                                                        fill="black" />
+                                                </svg>
+                                                ADD TO CART
+                                            </button>
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <div class="col-lg-8 col-md-7">
+                                    <div
+                                        class="content--wrap d-flex gap--8 flex-column justify-content-center align-items-start w--100">
+                                        <p class="text--secondary">Sets</p>
+                                        <h6 class="title fs--20 mb-0 fw--600">Kitchen Care</h6>
+                                        <div class="price--wrap d-flex gap--10 align-items-center w--100">
+                                            <p class="price fs--20">$126.00 </p>
+                                            <p class="offer--price fs--20 text-decoration-line-through">$140.00</p>
+                                        </div>
+                                        <p class="description text-color--lt">A complete cleaning solution designed to
+                                            keep kitchen and bathroom
+                                            countertops spotless, hygienic, and
+                                            streak-free. Safe for daily use and suitable for multiple </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-12">
+                        <div class="product--card style--three list">
+                            <div class="row gy-4 align-items-center">
+                                <div class="col-lg-4 col-md-5">
+                                    <div
+                                        class="thumb--wrap mb-0 d-flex justify-content-center align-items-center position-relative w--100 radius--10 overflow-hidden">
+                                        <div
+                                            class="product-status d-flex justify-content-between align-items-center position-absolute w--100">
+                                            <div class="badge--wrap">
+                                                <span class="badge sale fs--14 text--white fw--500">Popular</span>
+                                            </div>
+                                            <div class="fav-btn--wrap">
+                                                <button class="fav--btn p-0"><i
+                                                        class="fa-regular fa-heart"></i></button>
+                                            </div>
+                                        </div>
+
+                                        <div class="thumb">
+                                            <img src="/assets/images/product/l3-2.png" alt="...">
+                                        </div>
+
+                                        <div
+                                            class="cta--wrap d-flex justify-content-between align-items-center position-absolute w--100 gap--12">
+                                            <a class='product--cta text--black solid text-center fs--16 fw--500 d-flex align-items-center gap--8' href='/product-details'>
+                                                <svg width="19" height="13" viewBox="0 0 19 13" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M18.6961 5.99688C18.6687 5.93516 18.007 4.46719 16.5359 2.99609C14.5758 1.03594 12.1 0 9.37499 0C6.64999 0 4.17421 1.03594 2.21405 2.99609C0.742961 4.46719 0.0781175 5.9375 0.0538988 5.99688C0.0183622 6.07681 0 6.16331 0 6.25078C0 6.33826 0.0183622 6.42476 0.0538988 6.50469C0.0812425 6.56641 0.742961 8.03359 2.21405 9.50469C4.17421 11.4641 6.64999 12.5 9.37499 12.5C12.1 12.5 14.5758 11.4641 16.5359 9.50469C18.007 8.03359 18.6687 6.56641 18.6961 6.50469C18.7316 6.42476 18.75 6.33826 18.75 6.25078C18.75 6.16331 18.7316 6.07681 18.6961 5.99688ZM9.37499 11.25C6.9703 11.25 4.86952 10.3758 3.13046 8.65234C2.4169 7.94273 1.80983 7.13356 1.32812 6.25C1.8097 5.36636 2.41679 4.55717 3.13046 3.84766C4.86952 2.12422 6.9703 1.25 9.37499 1.25C11.7797 1.25 13.8805 2.12422 15.6195 3.84766C16.3345 4.557 16.9429 5.36619 17.4258 6.25C16.8625 7.30156 14.4086 11.25 9.37499 11.25ZM9.37499 2.5C8.63331 2.5 7.90829 2.71993 7.2916 3.13199C6.67492 3.54404 6.19427 4.12971 5.91044 4.81494C5.62662 5.50016 5.55235 6.25416 5.69705 6.98159C5.84174 7.70902 6.19889 8.3772 6.72334 8.90165C7.24779 9.4261 7.91597 9.78325 8.6434 9.92795C9.37083 10.0726 10.1248 9.99838 10.8101 9.71455C11.4953 9.43072 12.0809 8.95007 12.493 8.33339C12.9051 7.7167 13.125 6.99168 13.125 6.25C13.124 5.25576 12.7285 4.30253 12.0255 3.59949C11.3225 2.89645 10.3692 2.50103 9.37499 2.5ZM9.37499 8.75C8.88054 8.75 8.39719 8.60338 7.98607 8.32867C7.57494 8.05397 7.25451 7.66352 7.06529 7.20671C6.87607 6.74989 6.82657 6.24723 6.92303 5.76227C7.01949 5.27732 7.25759 4.83186 7.60722 4.48223C7.95686 4.1326 8.40231 3.8945 8.88727 3.79804C9.37222 3.70157 9.87488 3.75108 10.3317 3.9403C10.7885 4.12952 11.179 4.44995 11.4537 4.86107C11.7284 5.2722 11.875 5.75555 11.875 6.25C11.875 6.91304 11.6116 7.54893 11.1428 8.01777C10.6739 8.48661 10.038 8.75 9.37499 8.75Z"
+                                                        fill="black" />
+                                                </svg>
+                                                QUICK VIEW
+                                            </a>
+                                            <button
+                                                class="product--cta text--black fs--16 fw--500 d-flex align-items-center gap--8">
+                                                <svg width="18" height="16" viewBox="0 0 18 16" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M17.4944 14.2281L16.3803 4.85313C16.3442 4.54767 16.1967 4.26626 15.9661 4.06274C15.7354 3.85922 15.4379 3.74787 15.1303 3.75H12.503C12.503 2.75544 12.1079 1.80161 11.4046 1.09835C10.7013 0.395088 9.74752 0 8.75295 0C7.75839 0 6.80456 0.395088 6.1013 1.09835C5.39804 1.80161 5.00295 2.75544 5.00295 3.75H2.37249C2.06491 3.74787 1.76735 3.85922 1.53673 4.06274C1.3061 4.26626 1.15862 4.54767 1.12249 4.85313L0.00842284 14.2281C-0.011993 14.4031 0.00480623 14.5804 0.057719 14.7484C0.110632 14.9165 0.198463 15.0714 0.315454 15.2031C0.433291 15.3354 0.577689 15.4413 0.739227 15.514C0.900765 15.5867 1.07581 15.6245 1.25295 15.625H16.2467C16.4249 15.6254 16.6012 15.588 16.7638 15.5153C16.9265 15.4426 17.0719 15.3362 17.1905 15.2031C17.3069 15.0712 17.3942 14.9161 17.4465 14.7481C17.4989 14.5801 17.5152 14.4029 17.4944 14.2281ZM8.75295 1.25C9.416 1.25 10.0519 1.51339 10.5207 1.98223C10.9896 2.45107 11.253 3.08696 11.253 3.75H6.25295C6.25295 3.08696 6.51635 2.45107 6.98519 1.98223C7.45403 1.51339 8.08991 1.25 8.75295 1.25ZM1.25295 14.375L2.37249 5H5.00295V6.875C5.00295 7.04076 5.0688 7.19973 5.18601 7.31694C5.30322 7.43415 5.46219 7.5 5.62795 7.5C5.79371 7.5 5.95269 7.43415 6.0699 7.31694C6.18711 7.19973 6.25295 7.04076 6.25295 6.875V5H11.253V6.875C11.253 7.04076 11.3188 7.19973 11.436 7.31694C11.5532 7.43415 11.7122 7.5 11.878 7.5C12.0437 7.5 12.2027 7.43415 12.3199 7.31694C12.4371 7.19973 12.503 7.04076 12.503 6.875V5H15.1397L16.2467 14.375H1.25295Z"
+                                                        fill="black" />
+                                                </svg>
+                                                ADD TO CART
+                                            </button>
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <div class="col-lg-8 col-md-7">
+                                    <div
+                                        class="content--wrap d-flex gap--8 flex-column justify-content-center align-items-start w--100">
+                                        <p class="text--secondary">Sets</p>
+                                        <h6 class="title fs--20 mb-0 fw--600">Bathroom Care</h6>
+                                        <div class="price--wrap d-flex gap--10 align-items-center w--100">
+                                            <p class="price fs--20">$200.00 </p>
+                                            <p class="offer--price fs--20 text-decoration-line-through">$250.00</p>
+                                        </div>
+                                        <p class="description text-color--lt">
+                                            Specially formulated to eliminate tough grime from kitchens, bathrooms, and
+                                            worktops while leaving a sparkling, streak-free finish after every use.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-12">
+                        <div class="product--card style--three list">
+                            <div class="row gy-4 align-items-center">
+                                <div class="col-lg-4 col-md-5">
+                                    <div
+                                        class="thumb--wrap mb-0 d-flex justify-content-center align-items-center position-relative w--100 radius--10 overflow-hidden">
+                                        <div
+                                            class="product-status d-flex justify-content-between align-items-center position-absolute w--100">
+                                            <div class="badge--wrap">
+                                                <span class="badge sale fs--14 text--white fw--500">Popular</span>
+                                            </div>
+                                            <div class="fav-btn--wrap">
+                                                <button class="fav--btn p-0"><i
+                                                        class="fa-regular fa-heart"></i></button>
+                                            </div>
+                                        </div>
+
+                                        <div class="thumb">
+                                            <img src="/assets/images/product/l3-3.png" alt="...">
+                                        </div>
+
+                                        <div
+                                            class="cta--wrap d-flex justify-content-between align-items-center position-absolute w--100 gap--12">
+                                            <a class='product--cta text--black solid text-center fs--16 fw--500 d-flex align-items-center gap--8' href='/product-details'>
+                                                <svg width="19" height="13" viewBox="0 0 19 13" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M18.6961 5.99688C18.6687 5.93516 18.007 4.46719 16.5359 2.99609C14.5758 1.03594 12.1 0 9.37499 0C6.64999 0 4.17421 1.03594 2.21405 2.99609C0.742961 4.46719 0.0781175 5.9375 0.0538988 5.99688C0.0183622 6.07681 0 6.16331 0 6.25078C0 6.33826 0.0183622 6.42476 0.0538988 6.50469C0.0812425 6.56641 0.742961 8.03359 2.21405 9.50469C4.17421 11.4641 6.64999 12.5 9.37499 12.5C12.1 12.5 14.5758 11.4641 16.5359 9.50469C18.007 8.03359 18.6687 6.56641 18.6961 6.50469C18.7316 6.42476 18.75 6.33826 18.75 6.25078C18.75 6.16331 18.7316 6.07681 18.6961 5.99688ZM9.37499 11.25C6.9703 11.25 4.86952 10.3758 3.13046 8.65234C2.4169 7.94273 1.80983 7.13356 1.32812 6.25C1.8097 5.36636 2.41679 4.55717 3.13046 3.84766C4.86952 2.12422 6.9703 1.25 9.37499 1.25C11.7797 1.25 13.8805 2.12422 15.6195 3.84766C16.3345 4.557 16.9429 5.36619 17.4258 6.25C16.8625 7.30156 14.4086 11.25 9.37499 11.25ZM9.37499 2.5C8.63331 2.5 7.90829 2.71993 7.2916 3.13199C6.67492 3.54404 6.19427 4.12971 5.91044 4.81494C5.62662 5.50016 5.55235 6.25416 5.69705 6.98159C5.84174 7.70902 6.19889 8.3772 6.72334 8.90165C7.24779 9.4261 7.91597 9.78325 8.6434 9.92795C9.37083 10.0726 10.1248 9.99838 10.8101 9.71455C11.4953 9.43072 12.0809 8.95007 12.493 8.33339C12.9051 7.7167 13.125 6.99168 13.125 6.25C13.124 5.25576 12.7285 4.30253 12.0255 3.59949C11.3225 2.89645 10.3692 2.50103 9.37499 2.5ZM9.37499 8.75C8.88054 8.75 8.39719 8.60338 7.98607 8.32867C7.57494 8.05397 7.25451 7.66352 7.06529 7.20671C6.87607 6.74989 6.82657 6.24723 6.92303 5.76227C7.01949 5.27732 7.25759 4.83186 7.60722 4.48223C7.95686 4.1326 8.40231 3.8945 8.88727 3.79804C9.37222 3.70157 9.87488 3.75108 10.3317 3.9403C10.7885 4.12952 11.179 4.44995 11.4537 4.86107C11.7284 5.2722 11.875 5.75555 11.875 6.25C11.875 6.91304 11.6116 7.54893 11.1428 8.01777C10.6739 8.48661 10.038 8.75 9.37499 8.75Z"
+                                                        fill="black" />
+                                                </svg>
+                                                QUICK VIEW
+                                            </a>
+                                            <button
+                                                class="product--cta text--black fs--16 fw--500 d-flex align-items-center gap--8">
+                                                <svg width="18" height="16" viewBox="0 0 18 16" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M17.4944 14.2281L16.3803 4.85313C16.3442 4.54767 16.1967 4.26626 15.9661 4.06274C15.7354 3.85922 15.4379 3.74787 15.1303 3.75H12.503C12.503 2.75544 12.1079 1.80161 11.4046 1.09835C10.7013 0.395088 9.74752 0 8.75295 0C7.75839 0 6.80456 0.395088 6.1013 1.09835C5.39804 1.80161 5.00295 2.75544 5.00295 3.75H2.37249C2.06491 3.74787 1.76735 3.85922 1.53673 4.06274C1.3061 4.26626 1.15862 4.54767 1.12249 4.85313L0.00842284 14.2281C-0.011993 14.4031 0.00480623 14.5804 0.057719 14.7484C0.110632 14.9165 0.198463 15.0714 0.315454 15.2031C0.433291 15.3354 0.577689 15.4413 0.739227 15.514C0.900765 15.5867 1.07581 15.6245 1.25295 15.625H16.2467C16.4249 15.6254 16.6012 15.588 16.7638 15.5153C16.9265 15.4426 17.0719 15.3362 17.1905 15.2031C17.3069 15.0712 17.3942 14.9161 17.4465 14.7481C17.4989 14.5801 17.5152 14.4029 17.4944 14.2281ZM8.75295 1.25C9.416 1.25 10.0519 1.51339 10.5207 1.98223C10.9896 2.45107 11.253 3.08696 11.253 3.75H6.25295C6.25295 3.08696 6.51635 2.45107 6.98519 1.98223C7.45403 1.51339 8.08991 1.25 8.75295 1.25ZM1.25295 14.375L2.37249 5H5.00295V6.875C5.00295 7.04076 5.0688 7.19973 5.18601 7.31694C5.30322 7.43415 5.46219 7.5 5.62795 7.5C5.79371 7.5 5.95269 7.43415 6.0699 7.31694C6.18711 7.19973 6.25295 7.04076 6.25295 6.875V5H11.253V6.875C11.253 7.04076 11.3188 7.19973 11.436 7.31694C11.5532 7.43415 11.7122 7.5 11.878 7.5C12.0437 7.5 12.2027 7.43415 12.3199 7.31694C12.4371 7.19973 12.503 7.04076 12.503 6.875V5H15.1397L16.2467 14.375H1.25295Z"
+                                                        fill="black" />
+                                                </svg>
+                                                ADD TO CART
+                                            </button>
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <div class="col-lg-8 col-md-7">
+                                    <div
+                                        class="content--wrap d-flex gap--8 flex-column justify-content-center align-items-start w--100">
+                                        <p class="text--secondary">Sets</p>
+                                        <h6 class="title fs--20 mb-0 fw--600">Floor Cleaning</h6>
+                                        <div class="price--wrap d-flex gap--10 align-items-center w--100">
+                                            <p class="price fs--20">$26.00 </p>
+                                            <p class="offer--price fs--20 text-decoration-line-through">$26.00</p>
+                                        </div>
+                                        <p class="description text-color--lt">
+                                            An effective cleaning formula designed for daily household use, delivering
+                                            long-lasting freshness and excellent results on multiple hard surfaces.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-12">
+                        <div class="product--card style--three list">
+                            <div class="row gy-4 align-items-center">
+                                <div class="col-lg-4 col-md-5">
+                                    <div
+                                        class="thumb--wrap mb-0 d-flex justify-content-center align-items-center position-relative w--100 radius--10 overflow-hidden">
+                                        <div
+                                            class="product-status d-flex justify-content-between align-items-center position-absolute w--100">
+                                            <div class="badge--wrap">
+                                                <span class="badge popular fs--14 text--black fw--500">Hot</span>
+                                            </div>
+                                            <div class="fav-btn--wrap">
+                                                <button class="fav--btn p-0"><i
+                                                        class="fa-regular fa-heart"></i></button>
+                                            </div>
+                                        </div>
+
+                                        <div class="thumb">
+                                            <img src="/assets/images/product/l3-4.png" alt="...">
+                                        </div>
+
+                                        <div
+                                            class="cta--wrap d-flex justify-content-between align-items-center position-absolute w--100 gap--12">
+                                            <a class='product--cta text--black solid text-center fs--16 fw--500 d-flex align-items-center gap--8' href='/product-details'>
+                                                <svg width="19" height="13" viewBox="0 0 19 13" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M18.6961 5.99688C18.6687 5.93516 18.007 4.46719 16.5359 2.99609C14.5758 1.03594 12.1 0 9.37499 0C6.64999 0 4.17421 1.03594 2.21405 2.99609C0.742961 4.46719 0.0781175 5.9375 0.0538988 5.99688C0.0183622 6.07681 0 6.16331 0 6.25078C0 6.33826 0.0183622 6.42476 0.0538988 6.50469C0.0812425 6.56641 0.742961 8.03359 2.21405 9.50469C4.17421 11.4641 6.64999 12.5 9.37499 12.5C12.1 12.5 14.5758 11.4641 16.5359 9.50469C18.007 8.03359 18.6687 6.56641 18.6961 6.50469C18.7316 6.42476 18.75 6.33826 18.75 6.25078C18.75 6.16331 18.7316 6.07681 18.6961 5.99688ZM9.37499 11.25C6.9703 11.25 4.86952 10.3758 3.13046 8.65234C2.4169 7.94273 1.80983 7.13356 1.32812 6.25C1.8097 5.36636 2.41679 4.55717 3.13046 3.84766C4.86952 2.12422 6.9703 1.25 9.37499 1.25C11.7797 1.25 13.8805 2.12422 15.6195 3.84766C16.3345 4.557 16.9429 5.36619 17.4258 6.25C16.8625 7.30156 14.4086 11.25 9.37499 11.25ZM9.37499 2.5C8.63331 2.5 7.90829 2.71993 7.2916 3.13199C6.67492 3.54404 6.19427 4.12971 5.91044 4.81494C5.62662 5.50016 5.55235 6.25416 5.69705 6.98159C5.84174 7.70902 6.19889 8.3772 6.72334 8.90165C7.24779 9.4261 7.91597 9.78325 8.6434 9.92795C9.37083 10.0726 10.1248 9.99838 10.8101 9.71455C11.4953 9.43072 12.0809 8.95007 12.493 8.33339C12.9051 7.7167 13.125 6.99168 13.125 6.25C13.124 5.25576 12.7285 4.30253 12.0255 3.59949C11.3225 2.89645 10.3692 2.50103 9.37499 2.5ZM9.37499 8.75C8.88054 8.75 8.39719 8.60338 7.98607 8.32867C7.57494 8.05397 7.25451 7.66352 7.06529 7.20671C6.87607 6.74989 6.82657 6.24723 6.92303 5.76227C7.01949 5.27732 7.25759 4.83186 7.60722 4.48223C7.95686 4.1326 8.40231 3.8945 8.88727 3.79804C9.37222 3.70157 9.87488 3.75108 10.3317 3.9403C10.7885 4.12952 11.179 4.44995 11.4537 4.86107C11.7284 5.2722 11.875 5.75555 11.875 6.25C11.875 6.91304 11.6116 7.54893 11.1428 8.01777C10.6739 8.48661 10.038 8.75 9.37499 8.75Z"
+                                                        fill="black" />
+                                                </svg>
+                                                QUICK VIEW
+                                            </a>
+                                            <button
+                                                class="product--cta text--black fs--16 fw--500 d-flex align-items-center gap--8">
+                                                <svg width="18" height="16" viewBox="0 0 18 16" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M17.4944 14.2281L16.3803 4.85313C16.3442 4.54767 16.1967 4.26626 15.9661 4.06274C15.7354 3.85922 15.4379 3.74787 15.1303 3.75H12.503C12.503 2.75544 12.1079 1.80161 11.4046 1.09835C10.7013 0.395088 9.74752 0 8.75295 0C7.75839 0 6.80456 0.395088 6.1013 1.09835C5.39804 1.80161 5.00295 2.75544 5.00295 3.75H2.37249C2.06491 3.74787 1.76735 3.85922 1.53673 4.06274C1.3061 4.26626 1.15862 4.54767 1.12249 4.85313L0.00842284 14.2281C-0.011993 14.4031 0.00480623 14.5804 0.057719 14.7484C0.110632 14.9165 0.198463 15.0714 0.315454 15.2031C0.433291 15.3354 0.577689 15.4413 0.739227 15.514C0.900765 15.5867 1.07581 15.6245 1.25295 15.625H16.2467C16.4249 15.6254 16.6012 15.588 16.7638 15.5153C16.9265 15.4426 17.0719 15.3362 17.1905 15.2031C17.3069 15.0712 17.3942 14.9161 17.4465 14.7481C17.4989 14.5801 17.5152 14.4029 17.4944 14.2281ZM8.75295 1.25C9.416 1.25 10.0519 1.51339 10.5207 1.98223C10.9896 2.45107 11.253 3.08696 11.253 3.75H6.25295C6.25295 3.08696 6.51635 2.45107 6.98519 1.98223C7.45403 1.51339 8.08991 1.25 8.75295 1.25ZM1.25295 14.375L2.37249 5H5.00295V6.875C5.00295 7.04076 5.0688 7.19973 5.18601 7.31694C5.30322 7.43415 5.46219 7.5 5.62795 7.5C5.79371 7.5 5.95269 7.43415 6.0699 7.31694C6.18711 7.19973 6.25295 7.04076 6.25295 6.875V5H11.253V6.875C11.253 7.04076 11.3188 7.19973 11.436 7.31694C11.5532 7.43415 11.7122 7.5 11.878 7.5C12.0437 7.5 12.2027 7.43415 12.3199 7.31694C12.4371 7.19973 12.503 7.04076 12.503 6.875V5H15.1397L16.2467 14.375H1.25295Z"
+                                                        fill="black" />
+                                                </svg>
+                                                ADD TO CART
+                                            </button>
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <div class="col-lg-8 col-md-7">
+                                    <div
+                                        class="content--wrap d-flex gap--8 flex-column justify-content-center align-items-start w--100">
+                                        <p class="text--secondary">Sets</p>
+                                        <h6 class="title fs--20 mb-0 fw--600">Glass Care</h6>
+                                        <div class="price--wrap d-flex gap--10 align-items-center w--100">
+                                            <p class="price fs--20">$29.00 </p>
+                                            <p class="offer--price fs--20 text-decoration-line-through">$39.00</p>
+                                        </div>
+
+                                        <p class="description text-color--lt">
+                                            Perfect for everyday maintenance, this cleaner helps remove dust, spills,
+                                            and stubborn marks while protecting surfaces from everyday wear.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-12">
+                        <div class="product--card style--three list">
+                            <div class="row gy-4 align-items-center">
+                                <div class="col-lg-4 col-md-5">
+                                    <div
+                                        class="thumb--wrap mb-0 d-flex justify-content-center align-items-center position-relative w--100 radius--10 overflow-hidden">
+                                        <div
+                                            class="product-status d-flex justify-content-between align-items-center position-absolute w--100">
+                                            <div class="badge--wrap">
+                                                <span class="badge new fs--14 text--black fw--500">New</span>
+                                            </div>
+                                            <div class="fav-btn--wrap">
+                                                <button class="fav--btn p-0"><i
+                                                        class="fa-regular fa-heart"></i></button>
+                                            </div>
+                                        </div>
+
+                                        <div class="thumb">
+                                            <img src="/assets/images/product/l3-5.png" alt="...">
+                                        </div>
+
+                                        <div
+                                            class="cta--wrap d-flex justify-content-between align-items-center position-absolute w--100 gap--12">
+                                            <a class='product--cta text--black solid text-center fs--16 fw--500 d-flex align-items-center gap--8' href='/product-details'>
+                                                <svg width="19" height="13" viewBox="0 0 19 13" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M18.6961 5.99688C18.6687 5.93516 18.007 4.46719 16.5359 2.99609C14.5758 1.03594 12.1 0 9.37499 0C6.64999 0 4.17421 1.03594 2.21405 2.99609C0.742961 4.46719 0.0781175 5.9375 0.0538988 5.99688C0.0183622 6.07681 0 6.16331 0 6.25078C0 6.33826 0.0183622 6.42476 0.0538988 6.50469C0.0812425 6.56641 0.742961 8.03359 2.21405 9.50469C4.17421 11.4641 6.64999 12.5 9.37499 12.5C12.1 12.5 14.5758 11.4641 16.5359 9.50469C18.007 8.03359 18.6687 6.56641 18.6961 6.50469C18.7316 6.42476 18.75 6.33826 18.75 6.25078C18.75 6.16331 18.7316 6.07681 18.6961 5.99688ZM9.37499 11.25C6.9703 11.25 4.86952 10.3758 3.13046 8.65234C2.4169 7.94273 1.80983 7.13356 1.32812 6.25C1.8097 5.36636 2.41679 4.55717 3.13046 3.84766C4.86952 2.12422 6.9703 1.25 9.37499 1.25C11.7797 1.25 13.8805 2.12422 15.6195 3.84766C16.3345 4.557 16.9429 5.36619 17.4258 6.25C16.8625 7.30156 14.4086 11.25 9.37499 11.25ZM9.37499 2.5C8.63331 2.5 7.90829 2.71993 7.2916 3.13199C6.67492 3.54404 6.19427 4.12971 5.91044 4.81494C5.62662 5.50016 5.55235 6.25416 5.69705 6.98159C5.84174 7.70902 6.19889 8.3772 6.72334 8.90165C7.24779 9.4261 7.91597 9.78325 8.6434 9.92795C9.37083 10.0726 10.1248 9.99838 10.8101 9.71455C11.4953 9.43072 12.0809 8.95007 12.493 8.33339C12.9051 7.7167 13.125 6.99168 13.125 6.25C13.124 5.25576 12.7285 4.30253 12.0255 3.59949C11.3225 2.89645 10.3692 2.50103 9.37499 2.5ZM9.37499 8.75C8.88054 8.75 8.39719 8.60338 7.98607 8.32867C7.57494 8.05397 7.25451 7.66352 7.06529 7.20671C6.87607 6.74989 6.82657 6.24723 6.92303 5.76227C7.01949 5.27732 7.25759 4.83186 7.60722 4.48223C7.95686 4.1326 8.40231 3.8945 8.88727 3.79804C9.37222 3.70157 9.87488 3.75108 10.3317 3.9403C10.7885 4.12952 11.179 4.44995 11.4537 4.86107C11.7284 5.2722 11.875 5.75555 11.875 6.25C11.875 6.91304 11.6116 7.54893 11.1428 8.01777C10.6739 8.48661 10.038 8.75 9.37499 8.75Z"
+                                                        fill="black" />
+                                                </svg>
+                                                QUICK VIEW
+                                            </a>
+                                            <button
+                                                class="product--cta text--black fs--16 fw--500 d-flex align-items-center gap--8">
+                                                <svg width="18" height="16" viewBox="0 0 18 16" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M17.4944 14.2281L16.3803 4.85313C16.3442 4.54767 16.1967 4.26626 15.9661 4.06274C15.7354 3.85922 15.4379 3.74787 15.1303 3.75H12.503C12.503 2.75544 12.1079 1.80161 11.4046 1.09835C10.7013 0.395088 9.74752 0 8.75295 0C7.75839 0 6.80456 0.395088 6.1013 1.09835C5.39804 1.80161 5.00295 2.75544 5.00295 3.75H2.37249C2.06491 3.74787 1.76735 3.85922 1.53673 4.06274C1.3061 4.26626 1.15862 4.54767 1.12249 4.85313L0.00842284 14.2281C-0.011993 14.4031 0.00480623 14.5804 0.057719 14.7484C0.110632 14.9165 0.198463 15.0714 0.315454 15.2031C0.433291 15.3354 0.577689 15.4413 0.739227 15.514C0.900765 15.5867 1.07581 15.6245 1.25295 15.625H16.2467C16.4249 15.6254 16.6012 15.588 16.7638 15.5153C16.9265 15.4426 17.0719 15.3362 17.1905 15.2031C17.3069 15.0712 17.3942 14.9161 17.4465 14.7481C17.4989 14.5801 17.5152 14.4029 17.4944 14.2281ZM8.75295 1.25C9.416 1.25 10.0519 1.51339 10.5207 1.98223C10.9896 2.45107 11.253 3.08696 11.253 3.75H6.25295C6.25295 3.08696 6.51635 2.45107 6.98519 1.98223C7.45403 1.51339 8.08991 1.25 8.75295 1.25ZM1.25295 14.375L2.37249 5H5.00295V6.875C5.00295 7.04076 5.0688 7.19973 5.18601 7.31694C5.30322 7.43415 5.46219 7.5 5.62795 7.5C5.79371 7.5 5.95269 7.43415 6.0699 7.31694C6.18711 7.19973 6.25295 7.04076 6.25295 6.875V5H11.253V6.875C11.253 7.04076 11.3188 7.19973 11.436 7.31694C11.5532 7.43415 11.7122 7.5 11.878 7.5C12.0437 7.5 12.2027 7.43415 12.3199 7.31694C12.4371 7.19973 12.503 7.04076 12.503 6.875V5H15.1397L16.2467 14.375H1.25295Z"
+                                                        fill="black" />
+                                                </svg>
+                                                ADD TO CART
+                                            </button>
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <div class="col-lg-8 col-md-7">
+                                    <div
+                                        class="content--wrap d-flex gap--8 flex-column justify-content-center align-items-start w--100">
+                                        <p class="text--secondary">Sets</p>
+                                        <h6 class="title fs--20 mb-0 fw--600">Home Essentials</h6>
+                                        <div class="price--wrap d-flex gap--10 align-items-center w--100">
+                                            <p class="price fs--20">$100.00 </p>
+                                            <p class="offer--price fs--20 text-decoration-line-through">$128.00</p>
+                                        </div>
+                                        <p class="description text-color--lt">
+                                            A reliable home cleaning essential that delivers fast, effective results
+                                            while maintaining the natural look and finish of your surfaces.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-12">
+                        <div class="product--card style--three list">
+                            <div class="row gy-4 align-items-center">
+                                <div class="col-lg-4 col-md-5">
+                                    <div
+                                        class="thumb--wrap mb-0 d-flex justify-content-center align-items-center position-relative w--100 radius--10 overflow-hidden">
+                                        <div
+                                            class="product-status d-flex justify-content-between align-items-center position-absolute w--100">
+                                            <div class="badge--wrap">
+                                                <span class="badge new fs--14 text--black fw--500">New</span>
+                                            </div>
+                                            <div class="fav-btn--wrap">
+                                                <button class="fav--btn p-0"><i
+                                                        class="fa-regular fa-heart"></i></button>
+                                            </div>
+                                        </div>
+
+                                        <div class="thumb">
+                                            <img src="/assets/images/product/l3-1.png" alt="...">
+                                        </div>
+
+                                        <div
+                                            class="cta--wrap d-flex justify-content-between align-items-center position-absolute w--100 gap--12">
+                                            <a class='product--cta text--black solid text-center fs--16 fw--500 d-flex align-items-center gap--8' href='/product-details'>
+                                                <svg width="19" height="13" viewBox="0 0 19 13" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M18.6961 5.99688C18.6687 5.93516 18.007 4.46719 16.5359 2.99609C14.5758 1.03594 12.1 0 9.37499 0C6.64999 0 4.17421 1.03594 2.21405 2.99609C0.742961 4.46719 0.0781175 5.9375 0.0538988 5.99688C0.0183622 6.07681 0 6.16331 0 6.25078C0 6.33826 0.0183622 6.42476 0.0538988 6.50469C0.0812425 6.56641 0.742961 8.03359 2.21405 9.50469C4.17421 11.4641 6.64999 12.5 9.37499 12.5C12.1 12.5 14.5758 11.4641 16.5359 9.50469C18.007 8.03359 18.6687 6.56641 18.6961 6.50469C18.7316 6.42476 18.75 6.33826 18.75 6.25078C18.75 6.16331 18.7316 6.07681 18.6961 5.99688ZM9.37499 11.25C6.9703 11.25 4.86952 10.3758 3.13046 8.65234C2.4169 7.94273 1.80983 7.13356 1.32812 6.25C1.8097 5.36636 2.41679 4.55717 3.13046 3.84766C4.86952 2.12422 6.9703 1.25 9.37499 1.25C11.7797 1.25 13.8805 2.12422 15.6195 3.84766C16.3345 4.557 16.9429 5.36619 17.4258 6.25C16.8625 7.30156 14.4086 11.25 9.37499 11.25ZM9.37499 2.5C8.63331 2.5 7.90829 2.71993 7.2916 3.13199C6.67492 3.54404 6.19427 4.12971 5.91044 4.81494C5.62662 5.50016 5.55235 6.25416 5.69705 6.98159C5.84174 7.70902 6.19889 8.3772 6.72334 8.90165C7.24779 9.4261 7.91597 9.78325 8.6434 9.92795C9.37083 10.0726 10.1248 9.99838 10.8101 9.71455C11.4953 9.43072 12.0809 8.95007 12.493 8.33339C12.9051 7.7167 13.125 6.99168 13.125 6.25C13.124 5.25576 12.7285 4.30253 12.0255 3.59949C11.3225 2.89645 10.3692 2.50103 9.37499 2.5ZM9.37499 8.75C8.88054 8.75 8.39719 8.60338 7.98607 8.32867C7.57494 8.05397 7.25451 7.66352 7.06529 7.20671C6.87607 6.74989 6.82657 6.24723 6.92303 5.76227C7.01949 5.27732 7.25759 4.83186 7.60722 4.48223C7.95686 4.1326 8.40231 3.8945 8.88727 3.79804C9.37222 3.70157 9.87488 3.75108 10.3317 3.9403C10.7885 4.12952 11.179 4.44995 11.4537 4.86107C11.7284 5.2722 11.875 5.75555 11.875 6.25C11.875 6.91304 11.6116 7.54893 11.1428 8.01777C10.6739 8.48661 10.038 8.75 9.37499 8.75Z"
+                                                        fill="black" />
+                                                </svg>
+                                                QUICK VIEW
+                                            </a>
+                                            <button
+                                                class="product--cta text--black fs--16 fw--500 d-flex align-items-center gap--8">
+                                                <svg width="18" height="16" viewBox="0 0 18 16" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M17.4944 14.2281L16.3803 4.85313C16.3442 4.54767 16.1967 4.26626 15.9661 4.06274C15.7354 3.85922 15.4379 3.74787 15.1303 3.75H12.503C12.503 2.75544 12.1079 1.80161 11.4046 1.09835C10.7013 0.395088 9.74752 0 8.75295 0C7.75839 0 6.80456 0.395088 6.1013 1.09835C5.39804 1.80161 5.00295 2.75544 5.00295 3.75H2.37249C2.06491 3.74787 1.76735 3.85922 1.53673 4.06274C1.3061 4.26626 1.15862 4.54767 1.12249 4.85313L0.00842284 14.2281C-0.011993 14.4031 0.00480623 14.5804 0.057719 14.7484C0.110632 14.9165 0.198463 15.0714 0.315454 15.2031C0.433291 15.3354 0.577689 15.4413 0.739227 15.514C0.900765 15.5867 1.07581 15.6245 1.25295 15.625H16.2467C16.4249 15.6254 16.6012 15.588 16.7638 15.5153C16.9265 15.4426 17.0719 15.3362 17.1905 15.2031C17.3069 15.0712 17.3942 14.9161 17.4465 14.7481C17.4989 14.5801 17.5152 14.4029 17.4944 14.2281ZM8.75295 1.25C9.416 1.25 10.0519 1.51339 10.5207 1.98223C10.9896 2.45107 11.253 3.08696 11.253 3.75H6.25295C6.25295 3.08696 6.51635 2.45107 6.98519 1.98223C7.45403 1.51339 8.08991 1.25 8.75295 1.25ZM1.25295 14.375L2.37249 5H5.00295V6.875C5.00295 7.04076 5.0688 7.19973 5.18601 7.31694C5.30322 7.43415 5.46219 7.5 5.62795 7.5C5.79371 7.5 5.95269 7.43415 6.0699 7.31694C6.18711 7.19973 6.25295 7.04076 6.25295 6.875V5H11.253V6.875C11.253 7.04076 11.3188 7.19973 11.436 7.31694C11.5532 7.43415 11.7122 7.5 11.878 7.5C12.0437 7.5 12.2027 7.43415 12.3199 7.31694C12.4371 7.19973 12.503 7.04076 12.503 6.875V5H15.1397L16.2467 14.375H1.25295Z"
+                                                        fill="black" />
+                                                </svg>
+                                                ADD TO CART
+                                            </button>
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <div class="col-lg-8 col-md-7">
+                                    <div
+                                        class="content--wrap d-flex gap--8 flex-column justify-content-center align-items-start w--100">
+                                        <p class="text--secondary">Sets</p>
+                                        <h6 class="title fs--20 mb-0 fw--600">Air Freshener</h6>
+                                        <div class="price--wrap d-flex gap--10 align-items-center w--100">
+                                            <p class="price fs--20">$10.00 </p>
+                                            <p class="offer--price fs--20 text-decoration-line-through">$12.00</p>
+                                        </div>
+
+                                        <p class="description text-color--lt">
+                                            Advanced cleaning technology lifts away grease and fingerprints, leaving
+                                            countertops, sinks, and tiles spotless with minimal effort.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-12">
+                        <div class="product--card style--three list">
+                            <div class="row gy-4 align-items-center">
+                                <div class="col-lg-4 col-md-5">
+                                    <div
+                                        class="thumb--wrap mb-0 d-flex justify-content-center align-items-center position-relative w--100 radius--10 overflow-hidden">
+                                        <div
+                                            class="product-status d-flex justify-content-between align-items-center position-absolute w--100">
+                                            <div class="badge--wrap">
+                                                <span class="badge sale fs--14 text--white fw--500">Popular</span>
+                                            </div>
+                                            <div class="fav-btn--wrap">
+                                                <button class="fav--btn p-0"><i
+                                                        class="fa-regular fa-heart"></i></button>
+                                            </div>
+                                        </div>
+
+                                        <div class="thumb">
+                                            <img src="/assets/images/product/l3-3.png" alt="...">
+                                        </div>
+
+                                        <div
+                                            class="cta--wrap d-flex justify-content-between align-items-center position-absolute w--100 gap--12">
+                                            <a class='product--cta text--black solid text-center fs--16 fw--500 d-flex align-items-center gap--8' href='/product-details'>
+                                                <svg width="19" height="13" viewBox="0 0 19 13" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M18.6961 5.99688C18.6687 5.93516 18.007 4.46719 16.5359 2.99609C14.5758 1.03594 12.1 0 9.37499 0C6.64999 0 4.17421 1.03594 2.21405 2.99609C0.742961 4.46719 0.0781175 5.9375 0.0538988 5.99688C0.0183622 6.07681 0 6.16331 0 6.25078C0 6.33826 0.0183622 6.42476 0.0538988 6.50469C0.0812425 6.56641 0.742961 8.03359 2.21405 9.50469C4.17421 11.4641 6.64999 12.5 9.37499 12.5C12.1 12.5 14.5758 11.4641 16.5359 9.50469C18.007 8.03359 18.6687 6.56641 18.6961 6.50469C18.7316 6.42476 18.75 6.33826 18.75 6.25078C18.75 6.16331 18.7316 6.07681 18.6961 5.99688ZM9.37499 11.25C6.9703 11.25 4.86952 10.3758 3.13046 8.65234C2.4169 7.94273 1.80983 7.13356 1.32812 6.25C1.8097 5.36636 2.41679 4.55717 3.13046 3.84766C4.86952 2.12422 6.9703 1.25 9.37499 1.25C11.7797 1.25 13.8805 2.12422 15.6195 3.84766C16.3345 4.557 16.9429 5.36619 17.4258 6.25C16.8625 7.30156 14.4086 11.25 9.37499 11.25ZM9.37499 2.5C8.63331 2.5 7.90829 2.71993 7.2916 3.13199C6.67492 3.54404 6.19427 4.12971 5.91044 4.81494C5.62662 5.50016 5.55235 6.25416 5.69705 6.98159C5.84174 7.70902 6.19889 8.3772 6.72334 8.90165C7.24779 9.4261 7.91597 9.78325 8.6434 9.92795C9.37083 10.0726 10.1248 9.99838 10.8101 9.71455C11.4953 9.43072 12.0809 8.95007 12.493 8.33339C12.9051 7.7167 13.125 6.99168 13.125 6.25C13.124 5.25576 12.7285 4.30253 12.0255 3.59949C11.3225 2.89645 10.3692 2.50103 9.37499 2.5ZM9.37499 8.75C8.88054 8.75 8.39719 8.60338 7.98607 8.32867C7.57494 8.05397 7.25451 7.66352 7.06529 7.20671C6.87607 6.74989 6.82657 6.24723 6.92303 5.76227C7.01949 5.27732 7.25759 4.83186 7.60722 4.48223C7.95686 4.1326 8.40231 3.8945 8.88727 3.79804C9.37222 3.70157 9.87488 3.75108 10.3317 3.9403C10.7885 4.12952 11.179 4.44995 11.4537 4.86107C11.7284 5.2722 11.875 5.75555 11.875 6.25C11.875 6.91304 11.6116 7.54893 11.1428 8.01777C10.6739 8.48661 10.038 8.75 9.37499 8.75Z"
+                                                        fill="black" />
+                                                </svg>
+                                                QUICK VIEW
+                                            </a>
+                                            <button
+                                                class="product--cta text--black fs--16 fw--500 d-flex align-items-center gap--8">
+                                                <svg width="18" height="16" viewBox="0 0 18 16" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M17.4944 14.2281L16.3803 4.85313C16.3442 4.54767 16.1967 4.26626 15.9661 4.06274C15.7354 3.85922 15.4379 3.74787 15.1303 3.75H12.503C12.503 2.75544 12.1079 1.80161 11.4046 1.09835C10.7013 0.395088 9.74752 0 8.75295 0C7.75839 0 6.80456 0.395088 6.1013 1.09835C5.39804 1.80161 5.00295 2.75544 5.00295 3.75H2.37249C2.06491 3.74787 1.76735 3.85922 1.53673 4.06274C1.3061 4.26626 1.15862 4.54767 1.12249 4.85313L0.00842284 14.2281C-0.011993 14.4031 0.00480623 14.5804 0.057719 14.7484C0.110632 14.9165 0.198463 15.0714 0.315454 15.2031C0.433291 15.3354 0.577689 15.4413 0.739227 15.514C0.900765 15.5867 1.07581 15.6245 1.25295 15.625H16.2467C16.4249 15.6254 16.6012 15.588 16.7638 15.5153C16.9265 15.4426 17.0719 15.3362 17.1905 15.2031C17.3069 15.0712 17.3942 14.9161 17.4465 14.7481C17.4989 14.5801 17.5152 14.4029 17.4944 14.2281ZM8.75295 1.25C9.416 1.25 10.0519 1.51339 10.5207 1.98223C10.9896 2.45107 11.253 3.08696 11.253 3.75H6.25295C6.25295 3.08696 6.51635 2.45107 6.98519 1.98223C7.45403 1.51339 8.08991 1.25 8.75295 1.25ZM1.25295 14.375L2.37249 5H5.00295V6.875C5.00295 7.04076 5.0688 7.19973 5.18601 7.31694C5.30322 7.43415 5.46219 7.5 5.62795 7.5C5.79371 7.5 5.95269 7.43415 6.0699 7.31694C6.18711 7.19973 6.25295 7.04076 6.25295 6.875V5H11.253V6.875C11.253 7.04076 11.3188 7.19973 11.436 7.31694C11.5532 7.43415 11.7122 7.5 11.878 7.5C12.0437 7.5 12.2027 7.43415 12.3199 7.31694C12.4371 7.19973 12.503 7.04076 12.503 6.875V5H15.1397L16.2467 14.375H1.25295Z"
+                                                        fill="black" />
+                                                </svg>
+                                                ADD TO CART
+                                            </button>
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <div class="col-lg-8 col-md-7">
+                                    <div
+                                        class="content--wrap d-flex gap--8 flex-column justify-content-center align-items-start w--100">
+                                        <p class="text--secondary">Sets</p>
+                                        <h6 class="title fs--20 mb-0 fw--600">Countertop Cleaning Set</h6>
+                                        <div class="price--wrap d-flex gap--10 align-items-center w--100">
+                                            <p class="price fs--20">$26.00 </p>
+                                            <p class="offer--price fs--20 text-decoration-line-through">$26.00</p>
+                                        </div>
+                                        <p class="description text-color--lt">A complete cleaning solution designed to
+                                            keep kitchen and bathroom
+                                            countertops spotless, hygienic, and
+                                            streak-free. Safe for daily use and suitable for multiple </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-12">
+                        <div class="product--card style--three list">
+                            <div class="row gy-4 align-items-center">
+                                <div class="col-lg-4 col-md-5">
+                                    <div
+                                        class="thumb--wrap mb-0 d-flex justify-content-center align-items-center position-relative w--100 radius--10 overflow-hidden">
+                                        <div
+                                            class="product-status d-flex justify-content-between align-items-center position-absolute w--100">
+                                            <div class="badge--wrap">
+                                                <span class="badge sale fs--14 text--white fw--500">Popular</span>
+                                            </div>
+                                            <div class="fav-btn--wrap">
+                                                <button class="fav--btn p-0"><i
+                                                        class="fa-regular fa-heart"></i></button>
+                                            </div>
+                                        </div>
+
+                                        <div class="thumb">
+                                            <img src="/assets/images/product/l3-2.png" alt="...">
+                                        </div>
+
+                                        <div
+                                            class="cta--wrap d-flex justify-content-between align-items-center position-absolute w--100 gap--12">
+                                            <a class='product--cta text--black solid text-center fs--16 fw--500 d-flex align-items-center gap--8' href='/product-details'>
+                                                <svg width="19" height="13" viewBox="0 0 19 13" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M18.6961 5.99688C18.6687 5.93516 18.007 4.46719 16.5359 2.99609C14.5758 1.03594 12.1 0 9.37499 0C6.64999 0 4.17421 1.03594 2.21405 2.99609C0.742961 4.46719 0.0781175 5.9375 0.0538988 5.99688C0.0183622 6.07681 0 6.16331 0 6.25078C0 6.33826 0.0183622 6.42476 0.0538988 6.50469C0.0812425 6.56641 0.742961 8.03359 2.21405 9.50469C4.17421 11.4641 6.64999 12.5 9.37499 12.5C12.1 12.5 14.5758 11.4641 16.5359 9.50469C18.007 8.03359 18.6687 6.56641 18.6961 6.50469C18.7316 6.42476 18.75 6.33826 18.75 6.25078C18.75 6.16331 18.7316 6.07681 18.6961 5.99688ZM9.37499 11.25C6.9703 11.25 4.86952 10.3758 3.13046 8.65234C2.4169 7.94273 1.80983 7.13356 1.32812 6.25C1.8097 5.36636 2.41679 4.55717 3.13046 3.84766C4.86952 2.12422 6.9703 1.25 9.37499 1.25C11.7797 1.25 13.8805 2.12422 15.6195 3.84766C16.3345 4.557 16.9429 5.36619 17.4258 6.25C16.8625 7.30156 14.4086 11.25 9.37499 11.25ZM9.37499 2.5C8.63331 2.5 7.90829 2.71993 7.2916 3.13199C6.67492 3.54404 6.19427 4.12971 5.91044 4.81494C5.62662 5.50016 5.55235 6.25416 5.69705 6.98159C5.84174 7.70902 6.19889 8.3772 6.72334 8.90165C7.24779 9.4261 7.91597 9.78325 8.6434 9.92795C9.37083 10.0726 10.1248 9.99838 10.8101 9.71455C11.4953 9.43072 12.0809 8.95007 12.493 8.33339C12.9051 7.7167 13.125 6.99168 13.125 6.25C13.124 5.25576 12.7285 4.30253 12.0255 3.59949C11.3225 2.89645 10.3692 2.50103 9.37499 2.5ZM9.37499 8.75C8.88054 8.75 8.39719 8.60338 7.98607 8.32867C7.57494 8.05397 7.25451 7.66352 7.06529 7.20671C6.87607 6.74989 6.82657 6.24723 6.92303 5.76227C7.01949 5.27732 7.25759 4.83186 7.60722 4.48223C7.95686 4.1326 8.40231 3.8945 8.88727 3.79804C9.37222 3.70157 9.87488 3.75108 10.3317 3.9403C10.7885 4.12952 11.179 4.44995 11.4537 4.86107C11.7284 5.2722 11.875 5.75555 11.875 6.25C11.875 6.91304 11.6116 7.54893 11.1428 8.01777C10.6739 8.48661 10.038 8.75 9.37499 8.75Z"
+                                                        fill="black" />
+                                                </svg>
+                                                QUICK VIEW
+                                            </a>
+                                            <button
+                                                class="product--cta text--black fs--16 fw--500 d-flex align-items-center gap--8">
+                                                <svg width="18" height="16" viewBox="0 0 18 16" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M17.4944 14.2281L16.3803 4.85313C16.3442 4.54767 16.1967 4.26626 15.9661 4.06274C15.7354 3.85922 15.4379 3.74787 15.1303 3.75H12.503C12.503 2.75544 12.1079 1.80161 11.4046 1.09835C10.7013 0.395088 9.74752 0 8.75295 0C7.75839 0 6.80456 0.395088 6.1013 1.09835C5.39804 1.80161 5.00295 2.75544 5.00295 3.75H2.37249C2.06491 3.74787 1.76735 3.85922 1.53673 4.06274C1.3061 4.26626 1.15862 4.54767 1.12249 4.85313L0.00842284 14.2281C-0.011993 14.4031 0.00480623 14.5804 0.057719 14.7484C0.110632 14.9165 0.198463 15.0714 0.315454 15.2031C0.433291 15.3354 0.577689 15.4413 0.739227 15.514C0.900765 15.5867 1.07581 15.6245 1.25295 15.625H16.2467C16.4249 15.6254 16.6012 15.588 16.7638 15.5153C16.9265 15.4426 17.0719 15.3362 17.1905 15.2031C17.3069 15.0712 17.3942 14.9161 17.4465 14.7481C17.4989 14.5801 17.5152 14.4029 17.4944 14.2281ZM8.75295 1.25C9.416 1.25 10.0519 1.51339 10.5207 1.98223C10.9896 2.45107 11.253 3.08696 11.253 3.75H6.25295C6.25295 3.08696 6.51635 2.45107 6.98519 1.98223C7.45403 1.51339 8.08991 1.25 8.75295 1.25ZM1.25295 14.375L2.37249 5H5.00295V6.875C5.00295 7.04076 5.0688 7.19973 5.18601 7.31694C5.30322 7.43415 5.46219 7.5 5.62795 7.5C5.79371 7.5 5.95269 7.43415 6.0699 7.31694C6.18711 7.19973 6.25295 7.04076 6.25295 6.875V5H11.253V6.875C11.253 7.04076 11.3188 7.19973 11.436 7.31694C11.5532 7.43415 11.7122 7.5 11.878 7.5C12.0437 7.5 12.2027 7.43415 12.3199 7.31694C12.4371 7.19973 12.503 7.04076 12.503 6.875V5H15.1397L16.2467 14.375H1.25295Z"
+                                                        fill="black" />
+                                                </svg>
+                                                ADD TO CART
+                                            </button>
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <div class="col-lg-8 col-md-7">
+                                    <div
+                                        class="content--wrap d-flex gap--8 flex-column justify-content-center align-items-start w--100">
+                                        <p class="text--secondary">Sets</p>
+                                        <h6 class="title fs--20 mb-0 fw--600">Furniture Care</h6>
+                                        <div class="price--wrap d-flex gap--10 align-items-center w--100">
+                                            <p class="price fs--20">$116.00 </p>
+                                            <p class="offer--price fs--20 text-decoration-line-through">$126.00</p>
+                                        </div>
+
+                                        <p class="description text-color--lt">
+                                            Perfect for everyday maintenance, this cleaner helps remove dust, spills,
+                                            and stubborn marks while protecting surfaces from everyday wear.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- pagination -->
+                <div class="row">
+                    <div class="col-lg-12 justify-content-lg-start justify-content-center d-flex">
+                        <nav aria-label="Page navigation">
+                            <ul class="pagination gap--12">
+                                <li class="page-item">
+                                    <a class="page-link" href="#" aria-label="Previous">
+                                        <span aria-hidden="true"><i class="fa-solid fa-angle-left"></i></span>
+                                    </a>
+                                </li>
+                                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                                <li class="page-item">
+                                    <a class="page-link" href="#" aria-label="Next">
+                                        <span aria-hidden="true"><i class="fa-solid fa-angle-right"></i></span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+                <!-- / pagination -->
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="platform--meta section-bg--two py-100 position-relative">
+
+
+    <div class="element position-absolute">
+        <img src="/assets/images/common/devider.png" alt="...">
+    </div>
+
+    <div class="container-fluid four">
+        <div class="row gy-4 justify-content-center">
+            <div class="col-xl-3 col-lg-4 col-md-6">
+                <div
+                    class="platform--policy__card two bg--white d-flex  justify-content-center align-items-center gap--20">
+                    <div class="icon--wrap radius--50 d-flex justify-content-center align-items-center">
+                        <img src="/assets/images/icon/icon4.png" alt="...">
+                    </div>
+                    <div class="content--wrap d-flex flex-column justify-content-center align-items-start gap--8">
+                        <h6 class="mb-0 fs--24 fw--600">Free Shipping</h6>
+                        <p class="description text-color--lt">You will love at great low prices</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-6">
+                <div
+                    class="platform--policy__card two bg--white d-flex  justify-content-center align-items-center gap--20">
+                    <div class="icon--wrap radius--50 d-flex justify-content-center align-items-center">
+                        <img src="/assets/images/icon/icon1.png" alt="...">
+                    </div>
+                    <div class="content--wrap d-flex flex-column justify-content-center align-items-start gap--8">
+                        <h6 class="mb-0 fs--24 fw--600">14 Day Returns</h6>
+                        <p class="description text-color--lt">Within 30 days for an exchange.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-6">
+                <div
+                    class="platform--policy__card two bg--white d-flex  justify-content-center align-items-center gap--20">
+                    <div class="icon--wrap radius--50 d-flex justify-content-center align-items-center">
+                        <img src="/assets/images/icon/icon3.png" alt="...">
+                    </div>
+                    <div class="content--wrap d-flex flex-column justify-content-center align-items-start gap--8">
+                        <h6 class="mb-0 fs--24 fw--600">Flexible Payment</h6>
+                        <p class="description text-color--lt">Pay with Multiple Credit Cards</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-6">
+                <div
+                    class="platform--policy__card two bg--white d-flex justify-content-center align-items-center gap--20">
+                    <div class="icon--wrap radius--50 d-flex justify-content-center align-items-center">
+                        <img src="/assets/images/icon/icon2.png" alt="...">
+                    </div>
+                    <div class="content--wrap d-flex flex-column justify-content-center align-items-start gap--8">
+                        <h6 class="mb-0 fs--24 fw--600">Online Support</h6>
+                        <p class="description text-color--lt">24 hours a day, 7 days a week</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
