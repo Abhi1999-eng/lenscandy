@@ -53,6 +53,7 @@ jobs:
             --document-name "AWS-RunShellScript" \
             --comment "Deploy Lenscandy from GitHub Actions" \
             --parameters 'commands=[
+              "#!/bin/bash",
               "set -euxo pipefail",
               "cd /var/www/lenscandy",
               "git fetch origin master",
