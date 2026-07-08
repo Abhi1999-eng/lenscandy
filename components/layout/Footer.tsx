@@ -110,8 +110,7 @@ export default function Footer() {
                 </div>
                 <div className="col-lg-3 col-md-6">
                     <h6 className=" fs--24 title text--white">Contact us</h6>
-                    <p className="mb-20 text--white">1600 Pennsylvania Avenue NW,Washington, DC 20500,United
-                        States</p>
+                    <p className="mb-20 text--white">K-6 , UDYOG NAGAR ,PEERAGARHI , NEW DELHI 110041</p>
 
                     <ul className="d-flex flex-column gap--20">
                         <li><a href="https://wa.me/+8801777128803?text=Hello%20there!" className="text--white hover--underline"
@@ -119,7 +118,7 @@ export default function Footer() {
                         <li><a href="https://wa.me/+8801777128803?text=Hello%20there!" className="text--white hover--underline"
                                 target="_blank">+8801777128803</a></li>
                         <li><a href="mailto:dev.dinislam@gmail.com" className="text--white hover--underline"
-                                target="_blank">domincompany@gmail.com</a>
+                                target="_blank">lenskandy@gmail.com</a>
                         </li>
                     </ul>
                 </div>

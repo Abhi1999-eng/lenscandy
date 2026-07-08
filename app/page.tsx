@@ -53,51 +53,6 @@ export default function Home() {
     </div>
 </section>
 
-<section className="hight-quality-product--section position-relative">
-
-    <a className='hight-quality--product one position-absolute' href='product-details.html'>
-        <img src="assets/images/product/l2-2.png" alt="..."/>
-    </a>
-    <a className='hight-quality--product two position-absolute' href='product-details.html'>
-        <img src="assets/images/product/l2-3.png" alt="..."/>
-    </a>
-    <a className='hight-quality--product three position-absolute' href='product-details.html'>
-        <img src="assets/images/product/l2-10.png" alt="..."/>
-    </a>
-    <a className='hight-quality--product four position-absolute' href='product-details.html'>
-        <img src="assets/images/product/l2-5.png" alt="..."/>
-    </a>
-    <a className='hight-quality--product five position-absolute' href='product-details.html'>
-        <img src="assets/images/product/l2-6.png" alt="..."/>
-    </a>
-
-
-    <div className="container four position-relative">
-        <div className="row justify-content-center">
-            <div className="col-lg-6">
-                <div
-                    className="section-content--wrap d-flex flex-column justify-content-center align-items-center gap--32">
-                    <h6 className="section--title fs--60 fw--700 text-center mb-0">High-Quality Products Selection</h6>
-                    <p className="text-center text-color--lt w--90">Shop our curated selection of premium products, designed
-                        to elevate your
-                        everyday experiences</p>
-
-                    <div className="btn--wrap d-flex gap--32">
-                        <a className='btn btn--secondary btn--lg radius--4' href='all-product.html'>
-                            View Product
-                        </a>
-
-                        <a className='btn btn--dark btn--lg radius--4' href='about.html'>
-                            ABOUT US
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-</section>
-
 <section className="latest--product two section-bg--two py-100">
     <div className="container-fluid">
         <div className="row justify-content-center">
@@ -231,7 +186,7 @@ export default function Home() {
                         </div>
 
                         <div className="thumb">
-                            <img src="assets/images/product/l2-2.png" alt="..."/>
+                            <img src="assets/images/product/l2-1.png" alt="..."/>
                         </div>
                     </div>
 
@@ -302,7 +257,7 @@ export default function Home() {
                         </div>
 
                         <div className="thumb">
-                            <img src="assets/images/product/l2-3.png" alt="..."/>
+                            <img src="assets/images/product/l2-1.png" alt="..."/>
                         </div>
                     </div>
 
@@ -373,7 +328,7 @@ export default function Home() {
                         </div>
 
                         <div className="thumb">
-                            <img src="assets/images/product/l2-4.png" alt="..."/>
+                            <img src="assets/images/product/l2-1.png" alt="..."/>
                         </div>
                     </div>
 
@@ -444,7 +399,7 @@ export default function Home() {
                         </div>
 
                         <div className="thumb">
-                            <img src="assets/images/product/l2-5.png" alt="..."/>
+                            <img src="assets/images/product/l2-1.png" alt="..."/>
                         </div>
                     </div>
 
@@ -515,7 +470,7 @@ export default function Home() {
                         </div>
 
                         <div className="thumb">
-                            <img src="assets/images/product/l2-6.png" alt="..."/>
+                            <img src="assets/images/product/l2-1.png" alt="..."/>
                         </div>
                     </div>
 
@@ -586,7 +541,7 @@ export default function Home() {
                         </div>
 
                         <div className="thumb">
-                            <img src="assets/images/product/l2-7.png" alt="..."/>
+                            <img src="assets/images/product/l2-1.png" alt="..."/>
                         </div>
                     </div>
 
@@ -657,7 +612,7 @@ export default function Home() {
                         </div>
 
                         <div className="thumb">
-                            <img src="assets/images/product/l2-8.png" alt="..."/>
+                            <img src="assets/images/product/l2-1.png" alt="..."/>
                         </div>
                     </div>
 
@@ -726,7 +681,7 @@ export default function Home() {
                             </div>
                         </div>
                         <div className="thumb">
-                            <img src="assets/images/product/l2-9.png" alt="..."/>
+                            <img src="assets/images/product/l2-1.png" alt="..."/>
                         </div>
                     </div>
                     <div className="content--wrap d-flex gap--8 flex-column justify-content-center align-items-center">
@@ -794,7 +749,7 @@ export default function Home() {
                             </div>
                         </div>
                         <div className="thumb">
-                            <img src="assets/images/product/l2-10.png" alt="..."/>
+                            <img src="assets/images/product/l2-1.png" alt="..."/>
                         </div>
                     </div>
                     <div className="content--wrap d-flex gap--8 flex-column justify-content-center align-items-center">
@@ -1018,7 +973,7 @@ export default function Home() {
                             </div>
 
                             <div className="thumb">
-                                <img src="assets/images/product/l2-2.png" alt="..."/>
+                                <img src="assets/images/product/l2-1.png" alt="..."/>
                             </div>
                         </div>
 
@@ -1162,7 +1117,7 @@ export default function Home() {
                             </div>
 
                             <div className="thumb">
-                                <img src="assets/images/product/l2-4.png" alt="..."/>
+                                <img src="assets/images/product/l2-1.png" alt="..."/>
                             </div>
                         </div>
 
@@ -1234,7 +1189,7 @@ export default function Home() {
                             </div>
 
                             <div className="thumb">
-                                <img src="assets/images/product/l2-5.png" alt="..."/>
+                                <img src="assets/images/product/l2-1.png" alt="..."/>
                             </div>
                         </div>
 
@@ -1306,7 +1261,7 @@ export default function Home() {
                             </div>
 
                             <div className="thumb">
-                                <img src="assets/images/product/l2-6.png" alt="..."/>
+                                <img src="assets/images/product/l2-1.png" alt="..."/>
                             </div>
                         </div>
 
@@ -1378,7 +1333,7 @@ export default function Home() {
                             </div>
 
                             <div className="thumb">
-                                <img src="assets/images/product/l2-7.png" alt="..."/>
+                                <img src="assets/images/product/l2-1.png" alt="..."/>
                             </div>
                         </div>
 
@@ -1448,7 +1403,7 @@ export default function Home() {
                                 </div>
                             </div>
                             <div className="thumb">
-                                <img src="assets/images/product/l2-8.png" alt="..."/>
+                                <img src="assets/images/product/l2-1.png" alt="..."/>
                             </div>
                         </div>
 
@@ -1520,7 +1475,7 @@ export default function Home() {
                             </div>
 
                             <div className="thumb">
-                                <img src="assets/images/product/l2-9.png" alt="..."/>
+                                <img src="assets/images/product/l2-1.png" alt="..."/>
                             </div>
                         </div>
 
@@ -1592,7 +1547,7 @@ export default function Home() {
                             </div>
 
                             <div className="thumb">
-                                <img src="assets/images/product/l2-10.png" alt="..."/>
+                                <img src="assets/images/product/l2-1.png" alt="..."/>
                             </div>
                         </div>
 
@@ -2132,7 +2087,7 @@ export default function Home() {
             <div className="col-lg-2 col-md-3">
                 <div className="insta-gallery--card position-relative">
                     <div className="thumb--wrap overflow-hidden w--100">
-                        <img className="fit--img" src="assets/images/insta/in-1.png" alt="..."/>
+                        <img className="fit--img" src="assets/images/product/l2-1.png" alt="..."/>
                     </div>
                     <a href="https://instagram.com/"
                         className="button--wrap bg--white radius--50 position-absolute d-flex justify-content-center align-items-center fs--36">
@@ -2143,7 +2098,7 @@ export default function Home() {
             <div className="col-lg-2 col-md-3">
                 <div className="insta-gallery--card position-relative">
                     <div className="thumb--wrap overflow-hidden w--100">
-                        <img className="fit--img" src="assets/images/insta/in-2.png" alt="..."/>
+                        <img className="fit--img" src="assets/images/product/l2-1.png" alt="..."/>
                     </div>
                     <a href="https://instagram.com/"
                         className="button--wrap bg--white radius--50 position-absolute d-flex justify-content-center align-items-center fs--36">
@@ -2154,7 +2109,7 @@ export default function Home() {
             <div className="col-lg-2 col-md-3">
                 <div className="insta-gallery--card position-relative">
                     <div className="thumb--wrap overflow-hidden w--100">
-                        <img className="fit--img" src="assets/images/insta/in-3.png" alt="..."/>
+                        <img className="fit--img" src="assets/images/product/l2-1.png" alt="..."/>
                     </div>
                     <a href="https://instagram.com/"
                         className="button--wrap bg--white radius--50 position-absolute d-flex justify-content-center align-items-center fs--36">
@@ -2165,7 +2120,7 @@ export default function Home() {
             <div className="col-lg-2 col-md-3">
                 <div className="insta-gallery--card position-relative">
                     <div className="thumb--wrap overflow-hidden w--100">
-                        <img className="fit--img" src="assets/images/insta/in-4.png" alt="..."/>
+                        <img className="fit--img" src="assets/images/product/l2-1.png" alt="..."/>
                     </div>
                     <a href="https://instagram.com/"
                         className="button--wrap bg--white radius--50 position-absolute d-flex justify-content-center align-items-center fs--36">
@@ -2176,7 +2131,7 @@ export default function Home() {
             <div className="col-lg-2 col-md-3">
                 <div className="insta-gallery--card position-relative">
                     <div className="thumb--wrap overflow-hidden w--100">
-                        <img className="fit--img" src="assets/images/insta/in-5.png" alt="..."/>
+                        <img className="fit--img" src="assets/images/product/l2-1.png" alt="..."/>
                     </div>
                     <a href="https://instagram.com/"
                         className="button--wrap bg--white radius--50 position-absolute d-flex justify-content-center align-items-center fs--36">
@@ -2187,7 +2142,7 @@ export default function Home() {
             <div className="col-lg-2 col-md-3">
                 <div className="insta-gallery--card position-relative">
                     <div className="thumb--wrap overflow-hidden w--100">
-                        <img className="fit--img" src="assets/images/insta/in-6.png" alt="..."/>
+                        <img className="fit--img" src="assets/images/product/l2-1.png" alt="..."/>
                     </div>
                     <a href="https://instagram.com/"
                         className="button--wrap bg--white radius--50 position-absolute d-flex justify-content-center align-items-center fs--36">

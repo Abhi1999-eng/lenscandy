@@ -55,17 +55,17 @@ export default function Header() {
               </li>
               <li className="menu-link--wrap  d-flex align-items-center position-relative">
                 <Link className='text--black  text-uppercase' href='/all-product'>
-                 Eyeglasses
+                 All Product
                 </Link>
               </li>
               <li className="menu-link--wrap  d-flex align-items-center position-relative">
                 <a className='text--black  text-uppercase' href='contact.html'>
-                 Lenses
+                 COntact US
                 </a>
               </li>
               <li className="menu-link--wrap  d-flex align-items-center position-relative">
                 <a className='text--black  text-uppercase' href='blog.html'>
-                 Sunglasses
+                Blog
                 </a>
               </li>
               <li className="menu-link--wrap  d-flex align-items-center position-relative">
