@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Lenscandy | Eyewear for every day",
+  title: "Lenskandy | Eyewear for every day",
   description: "Shop prescription-ready eyeglasses, sunglasses and computer glasses.",
 };
 

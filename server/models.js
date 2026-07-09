@@ -99,8 +99,8 @@ const adminSchema = new mongoose.Schema(
 const settingSchema = new mongoose.Schema(
   {
     key: { type: String, unique: true, default: "store" },
-    storeName: { type: String, default: "Lenscandy" },
-    email: { type: String, default: "hello@lenscandy.com" },
+    storeName: { type: String, default: "Lenskandy" },
+    email: { type: String, default: "hello@lenskandy.com" },
     phone: { type: String, default: "+91 99999 99999" },
     address: { type: String, default: "New Delhi, India" },
     currency: { type: String, default: "INR" },

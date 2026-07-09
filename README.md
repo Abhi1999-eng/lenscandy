@@ -1,4 +1,4 @@
-# Lenscandy commerce
+# Lenskandy commerce
 
 Next.js storefront with a separate Express API, MongoDB persistence, and an
 authenticated admin workspace.
@@ -27,7 +27,7 @@ npm run dev
 | Backend API | http://localhost:3001/api |
 | Health check | http://localhost:3001/api/health |
 
-The local admin is `admin@lenscandy.com` / `Admin@123`. Override it with
+The local admin is `admin@lenskandy.com` / `Admin@123`. Override it with
 `ADMIN_EMAIL` and `ADMIN_PASSWORD` before running the seed command.
 
 ## Managed data

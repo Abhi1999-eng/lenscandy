@@ -16,7 +16,7 @@ async function bootstrap() {
     { email: adminEmail.toLowerCase() },
     {
       $setOnInsert: {
-        name: "Lenscandy Admin",
+        name: "Lenskandy Admin",
         email: adminEmail.toLowerCase(),
         passwordHash: await bcrypt.hash(adminPassword, 12),
         role: "admin",
@@ -26,7 +26,7 @@ async function bootstrap() {
   );
   await Setting.findOneAndUpdate(
     { key: "store" },
-    { $setOnInsert: { key: "store", storeName: "Lenscandy" } },
+    { $setOnInsert: { key: "store", storeName: "Lenskandy" } },
     { upsert: true },
   );
 

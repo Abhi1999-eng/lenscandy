@@ -94,8 +94,8 @@ async function seed() {
     { key: "store" },
     {
       key: "store",
-      storeName: "Lenscandy",
-      email: "hello@lenscandy.com",
+      storeName: "Lenskandy",
+      email: "hello@lenskandy.com",
       phone: "+91 99999 99999",
       address: "New Delhi, India",
       currency: "INR",
@@ -108,7 +108,7 @@ async function seed() {
   await Admin.findOneAndUpdate(
     { email: adminEmail.toLowerCase() },
     {
-      name: "Lenscandy Admin",
+      name: "Lenskandy Admin",
       email: adminEmail.toLowerCase(),
       passwordHash: await bcrypt.hash(adminPassword, 12),
       role: "admin",

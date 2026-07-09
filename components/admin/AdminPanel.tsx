@@ -77,7 +77,7 @@ export default function AdminPanel() {
   const [token, setToken] = useState(() =>
     typeof window === "undefined"
       ? ""
-      : localStorage.getItem("lenscandy_admin_token") || "",
+      : localStorage.getItem("lenskandy_admin_token") || "",
   );
   const [section, setSection] = useState<Section>("dashboard");
   const [dashboard, setDashboard] = useState<Dashboard | null>(null);
@@ -115,7 +115,7 @@ export default function AdminPanel() {
       const text = error instanceof Error ? error.message : "Unable to load admin data";
       setMessage(text);
       if (text.includes("authentication")) {
-        localStorage.removeItem("lenscandy_admin_token");
+        localStorage.removeItem("lenskandy_admin_token");
         setToken("");
       }
     } finally {
@@ -140,7 +140,7 @@ export default function AdminPanel() {
           password: form.get("password"),
         }),
       });
-      localStorage.setItem("lenscandy_admin_token", result.token);
+      localStorage.setItem("lenskandy_admin_token", result.token);
       setToken(result.token);
       setMessage("");
     } catch (error) {
@@ -180,10 +180,10 @@ export default function AdminPanel() {
         <form className="admin-login" onSubmit={login}>
           <div className="admin-brand">LC</div>
           <div>
-            <h1>Lenscandy admin</h1>
+            <h1>Lenskandy admin</h1>
             <p>Manage the storefront catalog and operations.</p>
           </div>
-          <label>Email<input name="email" type="email" defaultValue="admin@lenscandy.com" required /></label>
+          <label>Email<input name="email" type="email" defaultValue="admin@lenskandy.com" required /></label>
           <label>Password<input name="password" type="password" defaultValue="Admin@123" required /></label>
           {message && <p className="admin-alert">{message}</p>}
           <button disabled={loading}>{loading ? "Signing in..." : "Sign in"}</button>
@@ -196,7 +196,7 @@ export default function AdminPanel() {
   return (
     <main className="admin-app">
       <aside className="admin-sidebar">
-        <div className="admin-logo"><span>LC</span><div><strong>Lenscandy</strong><small>Commerce admin</small></div></div>
+        <div className="admin-logo"><span>LK</span><div><strong>Lenskandy</strong><small>Commerce admin</small></div></div>
         <nav>
           {nav.map(([key, label, Icon]) => (
             <button key={key} className={section === key ? "active" : ""} onClick={() => setSection(key)}>
@@ -205,14 +205,14 @@ export default function AdminPanel() {
           ))}
         </nav>
         <button className="admin-signout" onClick={() => {
-          localStorage.removeItem("lenscandy_admin_token");
+          localStorage.removeItem("lenskandy_admin_token");
           setToken("");
         }}><LogOut size={18} /> Sign out</button>
       </aside>
 
       <section className="admin-content">
         <header className="admin-topbar">
-          <div><p>Lenscandy commerce</p><h1>{nav.find(([key]) => key === section)?.[1]}</h1></div>
+          <div><p>Lenskandy commerce</p><h1>{nav.find(([key]) => key === section)?.[1]}</h1></div>
           <button className="admin-icon-button" title="Refresh data" onClick={loadAll}><RefreshCw size={18} /></button>
         </header>
         {message && <div className="admin-message">{message}<button onClick={() => setMessage("")}><X size={16} /></button></div>}

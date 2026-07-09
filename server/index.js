@@ -17,7 +17,7 @@ async function start() {
   app.use(errorHandler);
 
   app.listen(port, () => {
-    console.log(`Lenscandy API running at http://localhost:${port}/api`);
+    console.log(`Lenskandy API running at http://localhost:${port}/api`);
   });
 }
 

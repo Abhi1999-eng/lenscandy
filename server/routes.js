@@ -82,7 +82,7 @@ function crudRoutes(path, Model, { populate = "", beforeSave, beforeDelete } = {
 router.get("/health", (req, res) => {
   res.json({
     status: "ok",
-    service: "lenscandy-api",
+    service: "lenskandy-api",
     database: mongoose.connection.readyState === 1 ? "connected" : "disconnected",
   });
 });

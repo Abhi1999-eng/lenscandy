@@ -157,7 +157,7 @@ export default function Header() {
       <div className="align-items-center d-flex">
         <div className="logo-wrapper">
           <Link className='normal-logo' href='/' id='offcanvas-logo-normal'>
-            <Image src={logo} alt="Lenscandy" width={150} height={50} />
+            <Image src={logo} alt="Lenskandy" width={150} height={50} />
           </Link>
         </div>
       </div>
