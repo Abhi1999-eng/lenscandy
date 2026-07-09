@@ -70,8 +70,8 @@ jobs:
               "pm2 save",
               "nginx -t",
               "systemctl reload nginx",
-              "curl --fail --silent http://127.0.0.1:3001/api/health",
-              "curl --fail --silent http://127.0.0.1:3000/admin >/dev/null"
+              "curl --fail --silent --retry 10 --retry-delay 2 --retry-connrefused http://127.0.0.1:3001/api/health",
+              "curl --fail --silent --retry 10 --retry-delay 2 --retry-connrefused http://127.0.0.1:3000/admin >/dev/null"
             ]' \
             --query "Command.CommandId" \
             --output text)
