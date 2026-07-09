@@ -36,6 +36,8 @@ jobs:
         run: npm run lint
 
       - name: Build
+        env:
+          NEXT_PUBLIC_API_URL: /api
         run: npm run build
 
       - name: Configure AWS credentials
@@ -59,11 +61,17 @@ jobs:
               "git fetch origin master",
               "git reset --hard origin/master",
               "npm ci",
-              "npm run build",
-              "PORT=3000 pm2 restart lenscandy --update-env || PORT=3000 pm2 start npm --name lenscandy -- run start",
+              "bash scripts/configure-production.sh",
+              "npm run bootstrap",
+              "NEXT_PUBLIC_API_URL=/api NODE_OPTIONS=--max-old-space-size=1536 npm run build",
+              "pm2 delete lenscandy || true",
+              "PORT=3000 pm2 restart lenscandy-web --update-env || PORT=3000 pm2 start npm --name lenscandy-web -- run start",
+              "pm2 restart lenscandy-api --update-env || pm2 start npm --name lenscandy-api -- run start:backend",
               "pm2 save",
               "nginx -t",
-              "systemctl restart nginx"
+              "systemctl reload nginx",
+              "curl --fail --silent http://127.0.0.1:3001/api/health",
+              "curl --fail --silent http://127.0.0.1:3000/admin >/dev/null"
             ]' \
             --query "Command.CommandId" \
             --output text)
